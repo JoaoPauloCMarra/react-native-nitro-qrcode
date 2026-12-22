@@ -6,6 +6,19 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 Breaking changes are always listed first in each release section.
 
+## [0.13.1] - 2026-12-21
+
+### Breaking changes
+
+None.
+
+### Changed
+
+- Installed library code is unchanged from 0.13.0: the JavaScript, C++, Android, iOS and generated Nitro files are identical. Runtime dependencies, supported peer ranges, the JavaScript API and encoded PNG/SVG output are also unchanged.
+- Dependency baseline updated: Expo SDK 58.1 (`expo` ~58.1.4, `expo-router` ~58.1.1, `expo-status-bar` ~58.0.6), React Native 0.88.2, `react-native-screens` ~4.31.0 and `react-native-worklets` 0.13.3 in the example. React 19.3.0 and Nitro Modules 0.37.2 are unchanged.
+- Development tooling: `react-native-builder-bob` 0.44.2. Consumers of the published package are not affected.
+- README: the tested versions are now React Native 0.88.2 and `expo@~58.1.4`.
+
 ## [0.13.0] - 2026-11-18
 
 ### Breaking changes
