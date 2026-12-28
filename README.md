@@ -63,7 +63,7 @@ Supports React Native 0.77 or newer and Expo SDK 53 or newer (the
 Expo SDK 58.
 
 The current example and package gate use React Native `0.88.2` and Expo SDK 58
-(`expo@~58.1.4`).
+(`expo@~58.1.5`).
 `check:ci` also compiles the public source against React Native `0.87.0` for
 Strict TypeScript compatibility. Expo SDK 58 selects React Native `0.88.2`; do
 not override that version in the example. The baseline uses React `19.3.0` and
