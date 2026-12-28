@@ -1,6 +1,6 @@
 {
   "name": "react-native-nitro-qrcode",
-  "version": "0.13.1",
+  "version": "0.13.2",
   "description": "Fast QR code generator for React Native and Expo with Nitro, native C++, PNG export, gradients, and no react-native-svg or Skia.",
   "main": "lib/commonjs/index.js",
   "module": "lib/module/index.js",
@@ -145,7 +145,7 @@
     "react-native-nitro-modules": "0.37.2",
     "react-test-renderer": "19.3.0",
     "rimraf": "^6.1.6",
-    "ts-jest": "^29.4.15",
+    "ts-jest": "^29.4.16",
     "typescript": "^6.0.3"
   },
   "peerDependencies": {

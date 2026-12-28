@@ -48,7 +48,7 @@ expectValue(
 expectValue(
   "example Expo",
   dependencyValue(example, "dependencies", "expo"),
-  "~58.1.4",
+  "~58.1.5",
 );
 expectValue(
   "example React Native",

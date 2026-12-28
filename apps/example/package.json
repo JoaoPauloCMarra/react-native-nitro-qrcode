@@ -20,10 +20,10 @@
     "check": "bun run lint && bun run typecheck && bun run doctor"
   },
   "dependencies": {
-    "expo": "~58.1.4",
+    "expo": "~58.1.5",
     "expo-build-properties": "~58.0.12",
-    "expo-linking": "~58.0.17",
-    "expo-router": "~58.1.1",
+    "expo-linking": "~58.0.18",
+    "expo-router": "~58.1.2",
     "expo-status-bar": "~58.0.6",
     "expo-system-ui": "~58.0.7",
     "react": "19.3.0",
